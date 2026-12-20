@@ -121,11 +121,10 @@ The status is 200 when `ok` is `true` and 503 when not.
 
 ## Related
 
-| Repository | What it holds |
-| :--- | :--- |
-| [docs](https://github.com/Arclune-apps/docs) | How Arclune works |
-| [interfaces](https://github.com/Arclune-apps/interfaces) | The ABI and the contract addresses |
+[docs](https://github.com/Arclune-apps/docs) (how Arclune works) · [interfaces](https://github.com/Arclune-apps/interfaces)
+(the ABI and the contract addresses) · [verify](https://github.com/Arclune-apps/verify) (checks that an address is an
+Arclune token from your machine)
 
 ## License
 
-[MIT](LICENSE)
+MIT
