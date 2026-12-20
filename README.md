@@ -1,6 +1,6 @@
 # Arclune API
 
-The public read API of [Arclune](https://arclune-app.vercel.app) at **`https://arclune-app.vercel.app/api`**: live
+The public read API of [Arclune](https://arclune-apps.vercel.app) at **`https://arclune-apps.vercel.app/api`**: live
 prices of the tokenized assets, one quote, candles, the latest Robinhood Chain block and a health report.
 
 Every route is a `GET`, needs no key and answers JSON. A bad request answers `{ "error": "bad request" }` with 400, and a

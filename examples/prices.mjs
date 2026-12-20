@@ -1,5 +1,5 @@
 // Prints the live price of every asset. Node 18+: node examples/prices.mjs [TICKER ...]
-const BASE = "https://arclune-app.vercel.app";
+const BASE = "https://arclune-apps.vercel.app";
 
 const res = await fetch(`${BASE}/api/prices`);
 if (!res.ok) {

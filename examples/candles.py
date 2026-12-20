@@ -5,7 +5,7 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
-BASE = "https://arclune-app.vercel.app"
+BASE = "https://arclune-apps.vercel.app"
 ticker = (sys.argv[1] if len(sys.argv) > 1 else "TSLA").upper()
 interval = sys.argv[2] if len(sys.argv) > 2 else "1D"
 

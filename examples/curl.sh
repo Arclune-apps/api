@@ -1,6 +1,6 @@
 #!/bin/sh
 # Calls every public route once. Usage: sh examples/curl.sh [TICKER]
-BASE="https://arclune-app.vercel.app"
+BASE="https://arclune-apps.vercel.app"
 T="${1:-TSLA}"
 
 echo "== prices";  curl -s "$BASE/api/prices"
