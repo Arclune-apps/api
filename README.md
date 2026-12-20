@@ -42,7 +42,7 @@ The cache is on the CDN (`Cache-Control: public, s-maxage=…`), so many clients
 {
   "prices": {
     "TSLA": { "price": 393.61, "halted": false },
-    "ETH": { "price": 3000.12, "halted": false }
+    "ETH": { "price": 1569.24, "halted": false }
   },
   "at": 1797773730750
 }
